@@ -1,0 +1,27 @@
+﻿.section { width: min(90%, 1440px); margin-inline: auto; padding-block: clamp(32px, 5vw, 72px); border-top: 1px solid var(--line); scroll-margin-top: var(--navbar-height); }
+.section h2 { margin: 0 0 24px; font: 500 clamp(36px, 4vw, 58px)/1 var(--editorial); letter-spacing: -.02em; }
+.eyebrow { display: block; margin-bottom: 14px; color: #a8523c; font-size: 13px; letter-spacing: .18em; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; padding: 13px 22px; border-radius: 40px; background: #984c39; color: #fff; font-size: 14px; text-decoration: none; }
+.button:hover { background: #7f3d2d; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); }
+.card, .visual { margin: 0; border: 1px solid var(--line); border-radius: 22px; background: #f2efea; }
+.card { display: flex; flex-direction: column; padding: clamp(16px, 2vw, 28px); }
+.card h3 { margin: 0 0 14px; font: 600 clamp(24px, 2.15vw, 34px)/1.08 var(--editorial); }
+.card p, .details dd { margin: 0; color: #606a71; font-size: 14px; line-height: 1.55; }
+.details { flex: 1; margin: 0 0 20px; }
+.details dt { margin-top: 12px; color: #a8523c; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.details dt:first-child { margin-top: 0; }
+.details dd { margin-top: 4px; }
+.textLink { padding-top: 12px; border-top: 1px solid var(--line); color: var(--ink); font-size: 14px; text-underline-offset: 3px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.filters button { padding: 8px 16px; border: 1px solid var(--line); border-radius: 24px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.srOnly { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.visual { overflow: hidden; }
+.visual > div { position: relative; aspect-ratio: 4 / 3; background: #eae3da; }
+.visual img { object-fit: cover; object-position: center 25%; }
+.visual figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; padding: 14px 16px; font-size: 14px; }
+.visual small { color: #a8523c; }
+.contact { text-align: center; }
+@media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
